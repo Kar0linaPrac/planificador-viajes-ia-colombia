@@ -96,25 +96,4 @@ Además, el mensaje del usuario (`user_message`) inyecta:
 - Si algo falla (no hay internet, API caída, etc.), devuelve un mensaje neutro sin inventar datos.
 - El resumen de clima se pasa como contexto al modelo, de forma que no “alucine” sobre el clima actual.
 
-### 4.4 Limitaciones y extensiones posibles
 
-- Actualmente no se consultan precios de vuelos en tiempo real; esto se podría ampliar con una API adicional.
-- La base de conocimiento (RAG) puede ampliarse con más ciudades, reseñas y datos.
-- Podría añadirse un modo de exportar el itinerario a PDF o a un archivo de texto.
-
-## 5. Cómo mostrar este trabajo en la clase
-
-En la presentación puedes:
-
-1. Mostrar el diagrama conceptual:
-   - Usuario → Interfaz Streamlit → LLM + RAG + Tool de clima → Itinerario.
-2. Explicar brevemente:
-   - Qué es Prompt Engineering y cómo lo aplicaste.
-   - Qué es RAG y cómo usas `destinations_co.json`.
-   - Qué es Tool Use y cómo llamas a la API de clima.
-3. Hacer una demo rápida:
-   - Origen: Bogotá.
-   - Destino: Cartagena.
-   - 5 días, presupuesto medio, intereses en playa y gastronomía.
-
-Con eso cubres los requisitos de la actividad con un enfoque práctico adaptado a Colombia.
