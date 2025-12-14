@@ -1,0 +1,135 @@
+{
+  "Bogotá": {
+    "country": "Colombia",
+    "region": "Andina",
+    "tags": [
+      "cultura",
+      "gastronomía",
+      "museos",
+      "vida nocturna"
+    ],
+    "average_daily_budget_cop": {
+      "bajo": 160000,
+      "medio": 280000,
+      "alto": 450000
+    },
+    "highlights": [
+      "Cerro de Monserrate",
+      "Museo del Oro",
+      "La Candelaria (Centro histórico)",
+      "Zona G (gastronomía)",
+      "Zona T y Parque de la 93 (vida nocturna)"
+    ],
+    "tips": [
+      "Llevar chaqueta impermeable, el clima cambia rápido.",
+      "El tráfico puede ser pesado, considerar tiempos de desplazamiento amplios.",
+      "En altura: hidratarse bien y no forzarse físicamente el primer día."
+    ]
+  },
+  "Cartagena": {
+    "country": "Colombia",
+    "region": "Caribe",
+    "tags": [
+      "playa",
+      "cultura",
+      "romántico",
+      "gastronomía"
+    ],
+    "average_daily_budget_cop": {
+      "bajo": 200000,
+      "medio": 350000,
+      "alto": 550000
+    },
+    "highlights": [
+      "Ciudad amurallada",
+      "Barrio Getsemaní",
+      "Castillo de San Felipe",
+      "Islas del Rosario",
+      "Playa Blanca"
+    ],
+    "tips": [
+      "El clima es muy caluroso y húmedo, usar bloqueador y ropa fresca.",
+      "Negociar precios de tours y taxis antes de tomar el servicio.",
+      "Temporada alta (diciembre–enero, Semana Santa) eleva mucho los precios."
+    ]
+  },
+  "Medellín": {
+    "country": "Colombia",
+    "region": "Andina",
+    "tags": [
+      "ciudad",
+      "innovación",
+      "gastronomía",
+      "aire libre"
+    ],
+    "average_daily_budget_cop": {
+      "bajo": 150000,
+      "medio": 260000,
+      "alto": 420000
+    },
+    "highlights": [
+      "Comuna 13 (tour guiado recomendado)",
+      "Parque Arví",
+      "Pueblito Paisa",
+      "Museo de Antioquia y Plaza Botero",
+      "Zona Provenza y Parque Lleras"
+    ],
+    "tips": [
+      "El sistema de metro y metrocable es eficiente y seguro.",
+      "Verificar zonas recomendadas por locales para salir de noche.",
+      "Clima agradable casi todo el año (ciudad de la eterna primavera)."
+    ]
+  },
+  "San Andrés": {
+    "country": "Colombia",
+    "region": "Caribe",
+    "tags": [
+      "playa",
+      "relajación",
+      "aventura acuática"
+    ],
+    "average_daily_budget_cop": {
+      "bajo": 210000,
+      "medio": 330000,
+      "alto": 520000
+    },
+    "highlights": [
+      "Johnny Cay",
+      "El Acuario y Haynes Cay",
+      "Vuelta a la isla en carro de golf o moto",
+      "Playa Spratt Bight",
+      "Actividad de snorkel en el mar de los siete colores"
+    ],
+    "tips": [
+      "Respetar las normas ambientales: no pisar corales, no extraer fauna marina.",
+      "Llevar zapatos acuáticos para proteger los pies.",
+      "Revisar el estado del mar según temporada (vientos, oleaje)."
+    ]
+  },
+  "Eje Cafetero": {
+    "country": "Colombia",
+    "region": "Cafetera",
+    "tags": [
+      "naturaleza",
+      "paisaje cultural",
+      "café",
+      "pueblos"
+    ],
+    "average_daily_budget_cop": {
+      "bajo": 140000,
+      "medio": 230000,
+      "alto": 380000
+    },
+    "highlights": [
+      "Valle de Cocora",
+      "Pueblos como Salento y Filandia",
+      "Recorridos por fincas cafeteras",
+      "Miradores y rutas de senderismo"
+    ],
+    "tips": [
+      "Llevar chaqueta ligera e impermeable, el clima puede ser lluvioso.",
+      "Reservar con anticipación en temporada alta.",
+      "Ideal para combinar actividades de naturaleza con gastronomía local."
+    ]
+  } 
+}
